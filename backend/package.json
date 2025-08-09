@@ -1,0 +1,18 @@
+{
+  "name": "nestjs-mongo-crud",
+  "version": "1.0.0",
+  "description": "A basic CRUD API built with NestJS and MongoDB",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@nestjs/core": "^7.0.0",
+    "@nestjs/common": "^7.0.0",
+    "@nestjs/mongoose": "^7.0.0",
+    "mongoose": "^6.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^14.0.28",
+    "@types/mongoose": "^6.0.2"
+  }
+}
